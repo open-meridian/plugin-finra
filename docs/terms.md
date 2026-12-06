@@ -1,0 +1,3 @@
+# Terms
+
+FINRA's Query API, with your firm's own FINRA API credential (a Public credential is enough). FINRA's API terms grant a non-exclusive licence to authorised users; forbid making the data available to others unless FINRA's specific terms allow it, building a competing product, and sharing credentials; ask that FINRA be named as owner and source. FINRA's specific terms for equity data limit use to non-commercial personal or professional use, and allow redistribution to end users only for their non-commercial use, without a fee, with FINRA identified. Whether your firm's use fits is yours to settle with FINRA; record it in this dataset's licence on Data sources. Short-sale volume is not short interest. Not affiliated with or endorsed by FINRA.

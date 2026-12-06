@@ -1,0 +1,86 @@
+{#- Datasets, at admin: the data role's (meridian/roles/data/datasets.html),
+    its notices and sections in its order and words, as tabs so the page fits
+    one screen, one shown at a time (`?view=`): "Served" (with the role's
+    "Subjects" under it), "Wants", then FINRA's: "Symbols" (each wanted
+    record, the symbol it is asked as or why none, and the last trade date
+    recorded, searched and paged) and "Terms". The role's content is drawn
+    here rather than at its blocks for the tabs alone; nothing is renamed or
+    reordered. No figure. -#}
+{% extends "meridian/roles/data/datasets.html" %}
+{% import "meridian/kit.html" as kit %}
+{% import "meridian/roles/_rows.html" as om %}
+{% block status %}{{ kit.status({"state": state[0], "label": state[1], "detail": state[2], "at": checked_at, "at_label": "Last checked"}) }}{% endblock %}
+{% block content %}
+{% if not data.wants and view in ("served", "wants") %}
+{% if caller.deployment_admin %}
+{{ om.next_step("No wants yet", "Nothing reads this dataset until a deployment admin licenses it and entitles a plugin on", "data-sources", "Data sources") }}
+{% else %}
+{{ om.next_step("No wants yet", "Nothing reads this dataset until a deployment admin licenses it and entitles a plugin on Data sources. Ask a deployment admin to license it.") }}
+{% endif %}
+{% endif %}
+<nav class="tabs" aria-label="Datasets" id="views">
+{% for key, label, count in [("served", "Served", data.served|length), ("wants", "Wants", wants), ("symbols", "Symbols", data.symbols|length), ("terms", "Terms", none)] %}
+<a class="tab{% if view == key %} on{% endif %}" href="?view={{ key }}"{% if view == key %} aria-current="page"{% endif %}>{{ label }}{% if count is not none %} <span class="count">{{ count }}</span>{% endif %}</a>
+{% endfor %}
+</nav>
+{% if view == "served" %}
+<section class="panel">
+<h2>Served</h2>
+<table class="one-line">
+<thead><tr><th>Dataset</th><th class="wide-only">Data</th><th class="wide-only">Arrives</th><th class="wide-only">Day</th><th>Licence</th><th class="wide-only">Entitled at the vendor</th><th class="num">Recorded</th><th class="num wide-only">Declined</th><th class="wide-only">Last recorded</th><th class="more"><span class="visually-hidden">Details</span></th></tr></thead><tbody>
+{% for row in data.served %}
+<tr><td><code>{{ row.dataset }}</code></td><td class="wide-only">{{ row.data }}</td><td class="wide-only">{{ row.arrives }}</td><td class="wide-only">{{ row.day }}</td><td>{{ "Licensed" if row.licensed else "Not licensed yet" }}</td><td class="wide-only">{{ row.entitled_at_vendor }}</td><td class="num">{{ row.recorded }}</td><td class="num wide-only">{{ row.declined }}</td><td class="wide-only">{{ row.last_recorded or "None yet" }}</td>
+<td class="more"><details class="row-detail" name="served"><summary aria-label="Details of {{ row.dataset }}">…</summary><div class="row-detail-pop"><h3>{{ row.dataset }}</h3><dl><dt>Data</dt><dd>{{ row.data }}</dd><dt>Arrives</dt><dd>{{ row.arrives }}</dd><dt>Day</dt><dd>{{ row.day }}</dd><dt>Terms and pricing</dt><dd>{{ row.default_terms or "Not described" }}</dd><dt>Licence</dt><dd>{{ "Licensed" if row.licensed else "Not licensed yet" }}</dd><dt>Entitled at the vendor</dt><dd>{{ row.entitled_at_vendor }}</dd><dt>Recorded</dt><dd>{{ row.recorded }}</dd><dt>Declined</dt><dd>{{ row.declined }}</dd><dt>Last recorded</dt><dd>{{ row.last_recorded or "None yet" }}</dd></dl></div></details></td></tr>
+{% endfor %}
+</tbody></table>
+</section>
+<section class="panel">
+<h2>Subjects</h2>
+<p>The deployment {{ "lets" if data.reads_instruments else "does not let" }} this plugin read an instrument's record.</p>
+</section>
+{% elif view == "wants" %}
+<section class="panel">
+<h2>Wants</h2>
+{% if wants > data.wants|length %}<p class="muted">The latest {{ data.wants|length }} of {{ wants }} wants are shown.</p>{% endif %}
+{% if data.wants %}
+<om-pager search="Search wants"><table class="one-line"><thead><tr><th>Dataset</th><th>Asked</th><th class="num">Subjects</th><th class="num wide-only">Recorded</th><th class="num wide-only">Declined</th><th>State</th></tr></thead><tbody>
+{% for want in data.wants %}
+<tr><td><code>{{ want.dataset }}</code></td><td>{{ want.asked }}</td><td class="num">{{ want.subjects }}</td><td class="num wide-only">{{ want.recorded }}</td><td class="num wide-only">{{ want.declined }}</td><td>{{ want.state }}</td></tr>
+{% endfor %}
+</tbody></table></om-pager>
+{% else %}
+<div class="empty-state"><strong>No wants yet</strong></div>
+{% endif %}
+</section>
+{% elif view == "symbols" %}
+<section class="panel">
+<h2>Symbols</h2>
+<form class="filters" method="get" role="search">
+<input type="hidden" name="view" value="symbols">
+<input type="search" name="q" value="{{ query }}" placeholder="Search symbols" aria-label="Search wanted records by record, symbol or why none">
+<button>Search</button>{% if query %} <a href="?view=symbols">Clear</a>{% endif %}
+<span class="muted">{{ shown|length }} of {{ data.symbols|length }}</span></form>
+{% if shown %}
+<om-pager>
+<table class="one-line">
+<thead><tr><th>Record</th><th>Symbol</th><th class="wide-only">Last trade date</th><th class="more"><span class="visually-hidden">Details</span></th></tr></thead>
+<tbody>
+{% for s in shown %}
+<tr data-symbol="{{ s.subject }}"><td><code>{{ s.subject }}</code></td><td>{% if s.symbol %}<code>{{ s.symbol }}</code>{% elif s.why %}<span class="badge warn">{{ s.why }}</span>{% else %}<span class="muted">Not read yet</span>{% endif %}</td><td class="wide-only">{{ (s.last_date|day) if s.last_date else "None yet" }}</td><td class="more"><details class="row-detail" name="symbols"><summary aria-label="Details of {{ s.subject }}">…</summary><div class="row-detail-pop"><h3>{{ s.subject }}</h3><dl><dt>Symbol</dt><dd>{% if s.symbol %}<code>{{ s.symbol }}</code>, from the record's ticker or symbol identifiers{% else %}None: {{ s.why or "not read yet" }}{% endif %}</dd><dt>Last trade date recorded</dt><dd>{{ (s.last_date|day) if s.last_date else "None yet" }}</dd><dt>Kept current</dt><dd>{{ "Yes, each evening" if s.kept_current else "When wanted" }}</dd></dl></div></details></td></tr>
+{% endfor %}
+</tbody>
+</table>
+</om-pager>
+{% elif query %}
+<div class="empty-state"><strong>No record matches "{{ query }}"</strong><p>Search by record, symbol or why none.</p></div>
+{% else %}
+<div class="empty-state"><strong>No record wanted yet</strong><p>Records appear here once a reader wants one.</p></div>
+{% endif %}
+</section>
+{% else %}
+<section class="panel">
+<h2>Terms</h2>
+<p>{{ data.terms }}</p>
+</section>
+{% endif %}
+{% endblock %}

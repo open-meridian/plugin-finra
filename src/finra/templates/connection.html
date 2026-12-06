@@ -1,0 +1,17 @@
+{#- Connection, at admin: the data role's (meridian/roles/data/connection.html),
+    with FINRA's nuance at its blocks only -- the head's status; a notice
+    naming the credential's settings while either is missing; "FINRA"
+    (whether a token is held, the last call, its status and the last error)
+    as a row of "Key"; and the pace as a row of "Limits and use". FINRA is
+    asked when wanted, so the role draws no "Sessions". Whether the client ID
+    and secret are set is said; their values never are, nor the token's. No
+    figure. -#}
+{% extends "meridian/roles/data/connection.html" %}
+{% import "meridian/kit.html" as kit %}
+{% block status %}{{ kit.status({"state": data.state, "label": data.said, "detail": detail, "at": data.last_call_at, "at_label": "Last call"}) }}{% endblock %}
+{% block vendor_notices %}{% if data.waiting %}<div class="notice warn" role="status" data-waiting>Waiting: {{ data.waiting }}. FINRA's API is asked with your firm's own FINRA API credential, from developer.finra.org (a Public credential is enough). Nothing is asked of FINRA until both are set in Settings.</div>{% endif %}{% endblock %}
+{% block vendor_rows %}{% if section == "Key" and data.mode != "No key" %}
+<tr data-finra><th scope="row">FINRA</th><td>Token {{ data.token }}; {% if data.last_call_at %}last call {{ data.last_call_at|moment }}, {{ data.last_status }}{% else %}not called yet{% endif %}</td><td class="more"><details class="row-detail" name="facts"><summary aria-label="Details of FINRA">…</summary><div class="row-detail-pop"><h3>FINRA</h3><dl><dt>Token</dt><dd>{{ data.token|capitalize }}</dd><dt>Last call</dt><dd>{{ (data.last_call_at|moment) if data.last_call_at else "Not yet" }}</dd><dt>Last status</dt><dd>{{ data.last_status or "None yet" }}</dd><dt>Last error</dt><dd>{{ data.last_error or "None" }}</dd><dt>Kept current</dt><dd>{{ (data.kept_current ~ " records, each evening at 18:30 New York") if data.kept_current else "None; each record is asked when wanted" }}</dd></dl><p class="hint">Read from {{ data.source }}. Answers kept: {{ data.responses_kept }}{% if data.kept_for %}, {{ data.kept_for }}{% endif %}.</p></div></details></td></tr>
+{% elif section == "Limits and use" %}
+<tr data-pace><th scope="row">Pace</th><td>{{ data.per_second }} requests a second at most{% if data.rate_limited %}; FINRA refused {{ data.rate_limited }}, each followed by a pause{% endif %}</td><td></td></tr>
+{% endif %}{% endblock %}
