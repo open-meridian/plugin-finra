@@ -1,0 +1,542 @@
+[
+ {
+  "reportingFacilityCode": "NCTRF",
+  "totalParQuantity": 40008.042456,
+  "shortParQuantity": 16003.216982,
+  "marketCode": "B",
+  "tradeReportDate": "2026-11-06",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 419
+ },
+ {
+  "reportingFacilityCode": "NQTRF",
+  "totalParQuantity": 80307.748456,
+  "shortParQuantity": 32124.099382,
+  "marketCode": "Q",
+  "tradeReportDate": "2026-11-06",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 125
+ },
+ {
+  "reportingFacilityCode": "NYTRF",
+  "totalParQuantity": 120607,
+  "shortParQuantity": 48244,
+  "marketCode": "N",
+  "tradeReportDate": "2026-11-06",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 331
+ },
+ {
+  "reportingFacilityCode": "NCTRF",
+  "totalParQuantity": 40112.771456,
+  "shortParQuantity": 16045.108582,
+  "marketCode": "B",
+  "tradeReportDate": "2026-11-09",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 148
+ },
+ {
+  "reportingFacilityCode": "NQTRF",
+  "totalParQuantity": 80412.477456,
+  "shortParQuantity": 32165.990982,
+  "marketCode": "Q",
+  "tradeReportDate": "2026-11-09",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 354
+ },
+ {
+  "reportingFacilityCode": "NYTRF",
+  "totalParQuantity": 120712,
+  "shortParQuantity": 48286,
+  "marketCode": "N",
+  "tradeReportDate": "2026-11-09",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 60
+ },
+ {
+  "reportingFacilityCode": "NCTRF",
+  "totalParQuantity": 40217.500456,
+  "shortParQuantity": 16087.000182,
+  "marketCode": "B",
+  "tradeReportDate": "2026-11-10",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 377
+ },
+ {
+  "reportingFacilityCode": "NQTRF",
+  "totalParQuantity": 80517.206456,
+  "shortParQuantity": 32207.882582,
+  "marketCode": "Q",
+  "tradeReportDate": "2026-11-10",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 83
+ },
+ {
+  "reportingFacilityCode": "NYTRF",
+  "totalParQuantity": 120816,
+  "shortParQuantity": 48328,
+  "marketCode": "N",
+  "tradeReportDate": "2026-11-10",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 289
+ },
+ {
+  "reportingFacilityCode": "NCTRF",
+  "totalParQuantity": 40322.229456,
+  "shortParQuantity": 16128.891782,
+  "marketCode": "B",
+  "tradeReportDate": "2026-11-11",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 106
+ },
+ {
+  "reportingFacilityCode": "NQTRF",
+  "totalParQuantity": 80621.935456,
+  "shortParQuantity": 32249.774182,
+  "marketCode": "Q",
+  "tradeReportDate": "2026-11-11",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 312
+ },
+ {
+  "reportingFacilityCode": "NYTRF",
+  "totalParQuantity": 120921,
+  "shortParQuantity": 48370,
+  "marketCode": "N",
+  "tradeReportDate": "2026-11-11",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 18
+ },
+ {
+  "reportingFacilityCode": "NCTRF",
+  "totalParQuantity": 40426.958456,
+  "shortParQuantity": 16170.783382,
+  "marketCode": "B",
+  "tradeReportDate": "2026-11-12",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 335
+ },
+ {
+  "reportingFacilityCode": "NQTRF",
+  "totalParQuantity": 80726.664456,
+  "shortParQuantity": 32291.665782,
+  "marketCode": "Q",
+  "tradeReportDate": "2026-11-12",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 41
+ },
+ {
+  "reportingFacilityCode": "NYTRF",
+  "totalParQuantity": 120026,
+  "shortParQuantity": 48012,
+  "marketCode": "N",
+  "tradeReportDate": "2026-11-12",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 244
+ },
+ {
+  "reportingFacilityCode": "NCTRF",
+  "totalParQuantity": 40531.687456,
+  "shortParQuantity": 16212.674982,
+  "marketCode": "B",
+  "tradeReportDate": "2026-11-13",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 64
+ },
+ {
+  "reportingFacilityCode": "NQTRF",
+  "totalParQuantity": 80831.393456,
+  "shortParQuantity": 32333.557382,
+  "marketCode": "Q",
+  "tradeReportDate": "2026-11-13",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 270
+ },
+ {
+  "reportingFacilityCode": "NYTRF",
+  "totalParQuantity": 120131,
+  "shortParQuantity": 48054,
+  "marketCode": "N",
+  "tradeReportDate": "2026-11-13",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 473
+ },
+ {
+  "reportingFacilityCode": "NCTRF",
+  "totalParQuantity": 40636.416456,
+  "shortParQuantity": 16254.566582,
+  "marketCode": "B",
+  "tradeReportDate": "2026-11-16",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 293
+ },
+ {
+  "reportingFacilityCode": "NQTRF",
+  "totalParQuantity": 80936.122456,
+  "shortParQuantity": 32375.448982,
+  "marketCode": "Q",
+  "tradeReportDate": "2026-11-16",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 499
+ },
+ {
+  "reportingFacilityCode": "NYTRF",
+  "totalParQuantity": 120235,
+  "shortParQuantity": 48096,
+  "marketCode": "N",
+  "tradeReportDate": "2026-11-16",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 202
+ },
+ {
+  "reportingFacilityCode": "NCTRF",
+  "totalParQuantity": 40741.145456,
+  "shortParQuantity": 16296.458182,
+  "marketCode": "B",
+  "tradeReportDate": "2026-11-17",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 22
+ },
+ {
+  "reportingFacilityCode": "NQTRF",
+  "totalParQuantity": 80040.848456,
+  "shortParQuantity": 32017.339382,
+  "marketCode": "Q",
+  "tradeReportDate": "2026-11-17",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 225
+ },
+ {
+  "reportingFacilityCode": "NYTRF",
+  "totalParQuantity": 120340,
+  "shortParQuantity": 48138,
+  "marketCode": "N",
+  "tradeReportDate": "2026-11-17",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 431
+ },
+ {
+  "reportingFacilityCode": "NCTRF",
+  "totalParQuantity": 40845.874456,
+  "shortParQuantity": 16338.349782,
+  "marketCode": "B",
+  "tradeReportDate": "2026-11-18",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 251
+ },
+ {
+  "reportingFacilityCode": "NQTRF",
+  "totalParQuantity": 80145.577456,
+  "shortParQuantity": 32059.230982,
+  "marketCode": "Q",
+  "tradeReportDate": "2026-11-18",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 454
+ },
+ {
+  "reportingFacilityCode": "NYTRF",
+  "totalParQuantity": 120445,
+  "shortParQuantity": 48180,
+  "marketCode": "N",
+  "tradeReportDate": "2026-11-18",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 160
+ },
+ {
+  "reportingFacilityCode": "NCTRF",
+  "totalParQuantity": 40950.603456,
+  "shortParQuantity": 16380.241382,
+  "marketCode": "B",
+  "tradeReportDate": "2026-11-19",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 480
+ },
+ {
+  "reportingFacilityCode": "NQTRF",
+  "totalParQuantity": 80250.306456,
+  "shortParQuantity": 32101.122582,
+  "marketCode": "Q",
+  "tradeReportDate": "2026-11-19",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 183
+ },
+ {
+  "reportingFacilityCode": "NYTRF",
+  "totalParQuantity": 120550,
+  "shortParQuantity": 48222,
+  "marketCode": "N",
+  "tradeReportDate": "2026-11-19",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 389
+ },
+ {
+  "reportingFacilityCode": "NCTRF",
+  "totalParQuantity": 40055.329456,
+  "shortParQuantity": 16022.131782,
+  "marketCode": "B",
+  "tradeReportDate": "2026-11-20",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 206
+ },
+ {
+  "reportingFacilityCode": "NQTRF",
+  "totalParQuantity": 80355.035456,
+  "shortParQuantity": 32143.014182,
+  "marketCode": "Q",
+  "tradeReportDate": "2026-11-20",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 412
+ },
+ {
+  "reportingFacilityCode": "NYTRF",
+  "totalParQuantity": 120654,
+  "shortParQuantity": 48263,
+  "marketCode": "N",
+  "tradeReportDate": "2026-11-20",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 118
+ },
+ {
+  "reportingFacilityCode": "NCTRF",
+  "totalParQuantity": 40160.058456,
+  "shortParQuantity": 16064.023382,
+  "marketCode": "B",
+  "tradeReportDate": "2026-11-23",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 435
+ },
+ {
+  "reportingFacilityCode": "NQTRF",
+  "totalParQuantity": 80459.764456,
+  "shortParQuantity": 32184.905782,
+  "marketCode": "Q",
+  "tradeReportDate": "2026-11-23",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 141
+ },
+ {
+  "reportingFacilityCode": "NYTRF",
+  "totalParQuantity": 120759,
+  "shortParQuantity": 48305,
+  "marketCode": "N",
+  "tradeReportDate": "2026-11-23",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 347
+ },
+ {
+  "reportingFacilityCode": "NCTRF",
+  "totalParQuantity": 40264.787456,
+  "shortParQuantity": 16105.914982,
+  "marketCode": "B",
+  "tradeReportDate": "2026-11-24",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 164
+ },
+ {
+  "reportingFacilityCode": "NQTRF",
+  "totalParQuantity": 80564.493456,
+  "shortParQuantity": 32226.797382,
+  "marketCode": "Q",
+  "tradeReportDate": "2026-11-24",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 370
+ },
+ {
+  "reportingFacilityCode": "NYTRF",
+  "totalParQuantity": 120864,
+  "shortParQuantity": 48347,
+  "marketCode": "N",
+  "tradeReportDate": "2026-11-24",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 76
+ },
+ {
+  "reportingFacilityCode": "NCTRF",
+  "totalParQuantity": 40369.516456,
+  "shortParQuantity": 16147.806582,
+  "marketCode": "B",
+  "tradeReportDate": "2026-11-25",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 393
+ },
+ {
+  "reportingFacilityCode": "NQTRF",
+  "totalParQuantity": 80669.222456,
+  "shortParQuantity": 32268.688982,
+  "marketCode": "Q",
+  "tradeReportDate": "2026-11-25",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 99
+ },
+ {
+  "reportingFacilityCode": "NYTRF",
+  "totalParQuantity": 120968,
+  "shortParQuantity": 48389,
+  "marketCode": "N",
+  "tradeReportDate": "2026-11-25",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 305
+ },
+ {
+  "reportingFacilityCode": "NCTRF",
+  "totalParQuantity": 40474.245456,
+  "shortParQuantity": 16189.698182,
+  "marketCode": "B",
+  "tradeReportDate": "2026-11-27",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 122
+ },
+ {
+  "reportingFacilityCode": "NQTRF",
+  "totalParQuantity": 80773.951456,
+  "shortParQuantity": 32310.580582,
+  "marketCode": "Q",
+  "tradeReportDate": "2026-11-27",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 328
+ },
+ {
+  "reportingFacilityCode": "NYTRF",
+  "totalParQuantity": 120073,
+  "shortParQuantity": 48031,
+  "marketCode": "N",
+  "tradeReportDate": "2026-11-27",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 31
+ },
+ {
+  "reportingFacilityCode": "NCTRF",
+  "totalParQuantity": 40578.974456,
+  "shortParQuantity": 16231.589782,
+  "marketCode": "B",
+  "tradeReportDate": "2026-11-30",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 351
+ },
+ {
+  "reportingFacilityCode": "NQTRF",
+  "totalParQuantity": 80878.680456,
+  "shortParQuantity": 32352.472182,
+  "marketCode": "Q",
+  "tradeReportDate": "2026-11-30",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 57
+ },
+ {
+  "reportingFacilityCode": "NYTRF",
+  "totalParQuantity": 120178,
+  "shortParQuantity": 48073,
+  "marketCode": "N",
+  "tradeReportDate": "2026-11-30",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 260
+ },
+ {
+  "reportingFacilityCode": "NCTRF",
+  "totalParQuantity": 40683.703456,
+  "shortParQuantity": 16273.481382,
+  "marketCode": "B",
+  "tradeReportDate": "2026-12-01",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 80
+ },
+ {
+  "reportingFacilityCode": "NQTRF",
+  "totalParQuantity": 80983.409456,
+  "shortParQuantity": 32394.363782,
+  "marketCode": "Q",
+  "tradeReportDate": "2026-12-01",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 286
+ },
+ {
+  "reportingFacilityCode": "NYTRF",
+  "totalParQuantity": 120283,
+  "shortParQuantity": 48115,
+  "marketCode": "N",
+  "tradeReportDate": "2026-12-01",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 489
+ },
+ {
+  "reportingFacilityCode": "NCTRF",
+  "totalParQuantity": 40788.432456,
+  "shortParQuantity": 16315.372982,
+  "marketCode": "B",
+  "tradeReportDate": "2026-12-02",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 309
+ },
+ {
+  "reportingFacilityCode": "NQTRF",
+  "totalParQuantity": 80088.135456,
+  "shortParQuantity": 32036.254182,
+  "marketCode": "Q",
+  "tradeReportDate": "2026-12-02",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 12
+ },
+ {
+  "reportingFacilityCode": "NYTRF",
+  "totalParQuantity": 120387,
+  "shortParQuantity": 48157,
+  "marketCode": "N",
+  "tradeReportDate": "2026-12-02",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 218
+ },
+ {
+  "reportingFacilityCode": "NCTRF",
+  "totalParQuantity": 40893.161456,
+  "shortParQuantity": 16357.264582,
+  "marketCode": "B",
+  "tradeReportDate": "2026-12-03",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 38
+ },
+ {
+  "reportingFacilityCode": "NQTRF",
+  "totalParQuantity": 80192.864456,
+  "shortParQuantity": 32078.145782,
+  "marketCode": "Q",
+  "tradeReportDate": "2026-12-03",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 241
+ },
+ {
+  "reportingFacilityCode": "NYTRF",
+  "totalParQuantity": 120492,
+  "shortParQuantity": 48199,
+  "marketCode": "N",
+  "tradeReportDate": "2026-12-03",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 447
+ },
+ {
+  "reportingFacilityCode": "NCTRF",
+  "totalParQuantity": 40997.890456,
+  "shortParQuantity": 16399.156182,
+  "marketCode": "B",
+  "tradeReportDate": "2026-12-04",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 267
+ },
+ {
+  "reportingFacilityCode": "NQTRF",
+  "totalParQuantity": 80297.593456,
+  "shortParQuantity": 32120.037382,
+  "marketCode": "Q",
+  "tradeReportDate": "2026-12-04",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 470
+ },
+ {
+  "reportingFacilityCode": "NYTRF",
+  "totalParQuantity": 120597,
+  "shortParQuantity": 48240,
+  "marketCode": "N",
+  "tradeReportDate": "2026-12-04",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 176
+ }
+]

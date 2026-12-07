@@ -1,0 +1,29 @@
+[
+ {
+  "reportingFacilityCode": "NCTRF",
+  "totalParQuantity": 40997.890456,
+  "shortParQuantity": 16399.156182,
+  "marketCode": "B",
+  "tradeReportDate": "2026-12-04",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 267
+ },
+ {
+  "reportingFacilityCode": "NQTRF",
+  "totalParQuantity": 130100.25,
+  "shortParQuantity": 52000.5,
+  "marketCode": "Q",
+  "tradeReportDate": "2026-12-04",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 470
+ },
+ {
+  "reportingFacilityCode": "NYTRF",
+  "totalParQuantity": 120597,
+  "shortParQuantity": 48240,
+  "marketCode": "N",
+  "tradeReportDate": "2026-12-04",
+  "securitiesInformationProcessorSymbolIdentifier": "ZZXA",
+  "shortExemptParQuantity": 176
+ }
+]

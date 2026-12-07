@@ -1,0 +1,8 @@
+meridian-finra
+Copyright 2026 Societal Lab Inc.
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The data this plugin reads is FINRA's, served through FINRA's Query API
+under FINRA's terms. This project is not affiliated with, endorsed by or
+certified by the Financial Industry Regulatory Authority (FINRA).

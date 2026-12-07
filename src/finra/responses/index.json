@@ -1,0 +1,12 @@
+{
+ "about": "Three fictitious symbols (ZZXA, ZZXB, ZZX/C) over twenty trade days, 6 November to 4 December 2026, written in the layout FINRA's Query API answers regShoDaily in: one row per reporting facility (B, Q and N), decimal quantities. One day, ZZXA's 4 December, has an updated second answer, served from the second request for ZZXA on. token.json is a token answer in FINRA's layout, holding no real token. The symbols and figures are invented. tools/record.py records real answers in the same layout.",
+ "answers": {
+  "ZZXA": "ZZXA.json",
+  "ZZXB": "ZZXB.json",
+  "ZZX/C": "ZZX-C.json"
+ },
+ "updates": {
+  "ZZXA": "ZZXA-updated.json"
+ },
+ "token": "token.json"
+}
