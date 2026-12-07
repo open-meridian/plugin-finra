@@ -109,7 +109,7 @@ deployment admin approves it.
   reports what it reaches (`role.report_external_accounts`, at start and
   when that changes), an admin of the plugin links each on its own Manage
   page (`role.link_external_account(..., acting_for=request.caller.header)`,
-  the accounts offered from `role.read_accounts_for_linking`), and which are
+  the accounts offered from `role.list_accounts`), and which are
   linked is the plugin's account scope (`plugin.account_scope()`, its
   `links`), read rather than kept. The template does exactly this: Setup
   links `reference-1`, and the Accounts page opens a statement for a linked
@@ -143,7 +143,7 @@ deployment admin approves it.
   heartbeat). Build no summary page or tiles of your own; report figures
   only where the plugin has work worth counting.
 - **Hear what the plugin's roles hear with each role class's `on_<row>`
-  methods** (`on_custodial_position_updated`), and keep nothing of it: the SDK
+  methods** (`on_custodial_position_changed`), and keep nothing of it: the SDK
   reads the store on every start and after any gap, loss or broken stream,
   handing what it read on as `heard.caught_up`. A handler sees each change
   once, in order, and no store number. Everything heard and read is within
