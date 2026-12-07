@@ -13,7 +13,7 @@ requires-python = ">=3.11"
 # up another. The Dockerfile's base is the same version. FINRA is read with
 # the standard library: no third-party dependency.
 dependencies = [
-  "open-meridian==0.37.1",
+  "open-meridian==0.38.0",
 ]
 
 [project.urls]
